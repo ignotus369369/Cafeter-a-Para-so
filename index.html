@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería Paraíso</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="header">
+    <div class="logo">☕ Paraíso</div>
+    <nav class="nav">
+      <a href="#" onclick="renderSection('inicio')">Inicio</a>
+      <a href="#" onclick="renderSection('cafes')">Cafés</a>
+      <a href="#" onclick="renderSection('postres')">Postres</a>
+      <a href="#" onclick="renderSection('panes')">Panadería</a>
+      <a href="#" onclick="renderSection('promos')">Promociones</a>
+    </nav>
+    <div class="cart" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main id="content"></main>
+
+  <!-- CARRITO -->
+  <div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+      <h2>Tu Pedido</h2>
+      <ul id="cart-list"></ul>
+      <p id="cart-total">Total: S/. 0</p>
+      <button onclick="closeCart()">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>📍 Huancayo, Perú | Delivery disponible</p>
+    <p>© 2025 Cafetería Paraíso</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
